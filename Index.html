@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lavish Women Salon | Services</title>
+  <style>
+    :root{
+      --bg:#fffaf7;
+      --card:#ffffff;
+      --text:#1f1b1a;
+      --muted:#6f6866;
+      --accent:#c47b6b;
+      --accent2:#8f5d52;
+      --line:#eadfd9;
+      --shadow:0 18px 50px rgba(80,45,36,.10);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Arial,Helvetica,sans-serif;
+      background:linear-gradient(180deg,#fffaf7, #fff3ee);
+      color:var(--text);
+    }
+    .wrap{
+      max-width:1180px;
+      margin:0 auto;
+      padding:24px;
+    }
+    .nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:10px 0 24px;
+      gap:12px;
+    }
+    .brand{
+      font-size:22px;
+      font-weight:700;
+      letter-spacing:.2px;
+    }
+    .nav a{
+      color:var(--text);
+      text-decoration:none;
+      margin-left:18px;
+      font-weight:600;
+    }
+    .hero{
+      display:grid;
+      grid-template-columns:1.2fr .8fr;
+      gap:24px;
+      align-items:stretch;
+      margin-top:10px;
+    }
+    .panel{
+      background:rgba(255,255,255,.8);
+      backdrop-filter:blur(8px);
+      border:1px solid rgba(196,123,107,.18);
+      border-radius:28px;
+      box-shadow:var(--shadow);
+    }
+    .hero-left{padding:42px}
+    h1{
+      font-size:clamp(38px,5vw,64px);
+      line-height:1.02;
+      margin:0 0 14px;
+    }
+    .sub{
+      font-size:18px;
+      color:var(--muted);
+      line-height:1.6;
+      max-width:620px;
+    }
+    .cta{
+      display:inline-block;
+      margin-top:24px;
+      background:linear-gradient(135deg,var(--accent),var(--accent2));
+      color:#fff;
+      padding:14px 22px;
+      border-radius:999px;
+      text-decoration:none;
+      font-weight:700;
+    }
+    .hero-right{
+      padding:26px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      gap:14px;
+    }
+    .mini{
+      background:#fff;
+      border:1px solid var(--line);
+      border-radius:20px;
+      padding:16px 18px;
+    }
+    .mini b{
+      display:block;
+      margin-bottom:4px;
+    }
+    .section{
+      margin-top:34px;
+    }
+    .section h2{
+      font-size:30px;
+      margin:0 0 12px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:18px;
+    }
+    .card{
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:22px;
+      padding:22px;
+      box-shadow:0 8px 24px rgba(49,28,23,.05);
+    }
+    .card h3{
+      margin:0 0 8px;
+      font-size:20px;
+    }
+    .card p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.55;
+    }
+    .badge{
+      display:inline-block;
+      margin-top:14px;
+      padding:8px 12px;
+      border-radius:999px;
+      background:#f9ece7;
+      color:var(--accent2);
+      font-weight:700;
+      font-size:13px;
+    }
+    .footer{
+      margin:38px 0 8px;
+      padding-top:18px;
+      border-top:1px solid var(--line);
+      color:var(--muted);
+      display:flex;
+      justify-content:space-between;
+      gap:12px;
+      flex-wrap:wrap;
+    }
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .nav{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">Lavish Women Salon</div>
+      <div>
+        <a href="services.html">Services</a>
+        <a href="booking.html">Book Appointment</a>
+      </div>
+    </div>
+
+    <div class="hero">
+      <div class="panel hero-left">
+        <h1>Beauty that feels polished, calm, and professional.</h1>
+        <div class="sub">
+          Discover premium salon services designed for your style, comfort, and confidence.
+          Book quickly online and enjoy a smoother experience from the first click.
+        </div>
+        <a class="cta" href="booking.html">Book an appointment</a>
+      </div>
+
+      <div class="panel hero-right">
+        <div class="mini">
+          <b>Fast booking</b>
+          <span>Choose a service, date, and time in one simple flow.</span>
+        </div>
+        <div class="mini">
+          <b>Trusted care</b>
+          <span>Beauty, grooming, and self-care services under one roof.</span>
+        </div>
+        <div class="mini">
+          <b>Modern look</b>
+          <span>A cleaner design that feels more premium on mobile and desktop.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Hair Services</h3>
+          <p>Hair extensions, hair cut, hairstyling, and beard trimming.</p>
+          <span class="badge">Style & Finish</span>
+        </div>
+        <div class="card">
+          <h3>Beauty Services</h3>
+          <p>Make-up services, facial, body waxing, and hair removal services.</p>
+          <span class="badge">Glow & Groom</span>
+        </div>
+        <div class="card">
+          <h3>Care Services</h3>
+          <p>Massage, manicure, pedicure, and full body hair removal.</p>
+          <span class="badge">Relax & Renew</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div>Lavish Women Salon</div>
+      <div>Services • Booking • Contact</div>
+    </div>
+  </div>
+</body>
+</html>
